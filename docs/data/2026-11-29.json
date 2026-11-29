@@ -1,0 +1,101 @@
+{
+  "snapshot": {
+    "timestamp": "2026-11-29T16:55:30.669Z",
+    "dateISO": "2026-11-29",
+    "market": {
+      "priceUsd": 4.696,
+      "priceChange24hPct": 0.4706889174154761,
+      "priceChange7dPct": -7.849293563579285,
+      "volume24hUsd": 3734860.041473954,
+      "marketCapUsd": 2848960251,
+      "fdvUsd": 4155004696,
+      "ath": 44.92,
+      "athChangePct": -89.54786
+    },
+    "protocol": {
+      "tvlUsd": 2867817778,
+      "tvlChange7dPct": -13.145358689508054,
+      "fees24hUsd": 929335.97,
+      "fees7dUsd": 10325431.96,
+      "revenue24hUsd": 92898,
+      "revenue7dUsd": 1174824,
+      "unichainTvlUsd": 20347074.5153448
+    },
+    "onChain": {
+      "totalSupply": 1000000000,
+      "circulatingSupply": 885244418.7861971,
+      "burnedTotal": 114755581.21380293,
+      "treasuryBalance": 262247996.305835,
+      "top10ConcentrationPct": null,
+      "newBurns24h": null
+    },
+    "derivatives": {
+      "openInterestUsd": 29440298.6,
+      "fundingRatePct": 0.01,
+      "longShortRatio": 1.73,
+      "liquidations24hUsd": null
+    },
+    "crossMarket": {
+      "ethPriceUsd": 1663.98,
+      "uniEthRatio": 0.0028221493046791425,
+      "btcDominance": 58.61105434317292,
+      "defiTvlUsd": 67846788331.02374
+    },
+    "governance": {
+      "activeProposals": [],
+      "recentDiscussion": [
+        "SEC's 2026 Guidance: Does Reliance on a Single Development Team Undermine Decentralization (https://gov.uniswap.org/t/secs-2026-guidance-does-reliance-on-a-single-development-team-undermine-decentralization/26351)",
+        "[Temp Check] Protocol Fee Expansion: v4 on Five More Chains (https://gov.uniswap.org/t/temp-check-protocol-fee-expansion-v4-on-five-more-chains/26349)",
+        "[Temp Check] Upgrade the v4 Protocol Fee System (https://gov.uniswap.org/t/temp-check-upgrade-the-v4-protocol-fee-system/26348)",
+        "[Temp Check] Upgrade VolatilePair hook and update X Layer Releaser (https://gov.uniswap.org/t/temp-check-upgrade-volatilepair-hook-and-update-x-layer-releaser/26337)",
+        "URC-5: Token Venue Policy (https://gov.uniswap.org/t/urc-5-token-venue-policy/26307)"
+      ]
+    },
+    "errors": []
+  },
+  "analysis": {
+    "headline": {
+      "en": "UNI trapped in net inflation despite burns, needs governance pivot to break $5.96 ceiling",
+      "zh": "UNI虽有回购销毁仍陷净通胀困局，需治理转向方可突破$5.96压制"
+    },
+    "stance": "bearish",
+    "confidence": "medium",
+    "keyChanges": [
+      {
+        "en": "Net inflation at +2.01%/year (17.78M UNI emitted vs 2.22M burned annually) despite burn narrative",
+        "zh": "尽管有销毁叙事，实际年化净通胀达+2.01%（年释放1778万枚 vs 销毁222万枚）"
+      },
+      {
+        "en": "TVL dropped -13.15% in 7 days to $2.87B, signaling protocol usage decline",
+        "zh": "TVL七日暴跌-13.15%至$28.7亿，协议使用量下滑"
+      },
+      {
+        "en": "24h volume collapsed to $3.73M, indicating extreme illiquidity or retail capitulation",
+        "zh": "24小时交易量暴跌至$373万，显示极度缺乏流动性或散户投降"
+      }
+    ],
+    "contrarianObservation": {
+      "en": "Price 21% below treasury burn cost ($4.69 vs $5.96) could be final accumulation zone before real-yield governance shift re-rates UNI to cash-flow asset with 5x+ PE upside",
+      "zh": "价格较国库销毁成本低21%（$4.69 vs $5.96），可能是实际收益治理转型前最后建仓机会，一旦转为现金流资产估值可达5倍以上PE"
+    },
+    "watchNext": [
+      {
+        "en": "'Upgrade v4 Protocol Fee System' temp check - could signal shift toward real-yield distribution model",
+        "zh": "'升级v4协议费用系统'温度检查提案——可能标志向实际收益分配模式转型"
+      },
+      {
+        "en": "TVL stabilization vs continued bleed - $2.5B is next critical support level",
+        "zh": "TVL止跌企稳还是继续流血——$25亿为下一关键支撑位"
+      },
+      {
+        "en": "Net inflation ratio evolution - watch for governance changes since protocol revenue needs 10x to match emissions at current price",
+        "zh": "净通胀比率演化——关注治理层变动，因当前价格下协议收入需增长10倍才能匹配释放量"
+      }
+    ],
+    "fullReasoning": {
+      "en": "UNI is trapped in a fundamental problem: despite the burn narrative, it remains net inflationary at +2.01%/year because protocol revenue can only afford to burn 2.22M UNI annually while 20M UNI are still being emitted for ecosystem budgets. This means circulating supply grows faster than burns can offset, creating persistent sell pressure. Price at $4.69 sits 21% below the treasury's own burn cost basis of $5.96, suggesting either the DAO overpaid or the market is pricing in this inflation problem. TVL dropping 13% in a week to $2.87B and 24h volume collapsing to just $3.73M indicate either user exodus or capitulation. The long/short ratio of 1.73 shows too many longs still hoping for recovery, typically a contrarian bearish signal. The only meaningful bullish catalyst is governance: three temp checks around v4 fee expansion and system upgrades suggest the DAO is finally addressing the revenue model. If these move UNI toward real yield (redirecting buybacks to stakers instead of burns), the token re-rates from governance optionality to cash-flow asset overnight. But until that passes, fundamentals argue for continued pressure. Price could bounce to retest the $5.96 treasury cost basis, but without solving net inflation, sustained upside remains capped.",
+      "zh": "UNI陷入根本性困境：尽管有销毁叙事，实际年化净通胀仍达+2.01%，因协议收入年化仅能负担销毁222万枚UNI，而生态预算每年仍释放2000万枚。这意味着流通供应增速超过销毁速度，形成持续抛压。当前价格$4.69较国库自身销毁成本$5.96低21%，表明DAO要么当时买贵了，要么市场正在消化这一通胀问题。TVL一周跌13%至$28.7亿，24小时交易量暴跌至仅$373万，显示用户流失或投降。多空账户比1.73表明仍有过多多头期待反弹，这通常是反向看跌信号。唯一有意义的看涨催化剂是治理：三项关于v4费用扩展和系统升级的温度检查提案显示DAO终于开始处理收入模型问题。若这些提案推动UNI转向实际收益（将回购从销毁改为质押分红），代币将从治理期权一夜重估为现金流资产。但在通过之前，基本面仍主张持续承压。价格可能反弹测试$5.96国库成本基准，但不解决净通胀问题，持续上涨空间受限。"
+    }
+  },
+  "savedAt": "2026-11-29T16:56:20.474Z"
+}
