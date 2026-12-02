@@ -1,0 +1,101 @@
+{
+  "snapshot": {
+    "timestamp": "2026-12-02T05:45:00.347Z",
+    "dateISO": "2026-12-02",
+    "market": {
+      "priceUsd": 4.829,
+      "priceChange24hPct": -2.817468303481597,
+      "priceChange7dPct": 7.790178571428555,
+      "volume24hUsd": 6406177.151284154,
+      "marketCapUsd": 2928888730,
+      "fdvUsd": 4271782628,
+      "ath": 44.92,
+      "athChangePct": -89.25557
+    },
+    "protocol": {
+      "tvlUsd": 2921219702,
+      "tvlChange7dPct": 0.9183855577878859,
+      "fees24hUsd": 1834989,
+      "fees7dUsd": 9488908.18,
+      "revenue24hUsd": 168440,
+      "revenue7dUsd": 1091130,
+      "unichainTvlUsd": 20034787.815419484
+    },
+    "onChain": {
+      "totalSupply": 1000000000,
+      "circulatingSupply": 885150418.7861971,
+      "burnedTotal": 114849581.21380293,
+      "treasuryBalance": 262247996.305835,
+      "top10ConcentrationPct": null,
+      "newBurns24h": null
+    },
+    "derivatives": {
+      "openInterestUsd": 30338340.675,
+      "fundingRatePct": -0.00363258003155,
+      "longShortRatio": 1.71,
+      "liquidations24hUsd": null
+    },
+    "crossMarket": {
+      "ethPriceUsd": 1670.5,
+      "uniEthRatio": 0.002890751272074229,
+      "btcDominance": 57.70941441735368,
+      "defiTvlUsd": 67427396603.81801
+    },
+    "governance": {
+      "activeProposals": [],
+      "recentDiscussion": [
+        "SEC's 2026 Guidance: Does Reliance on a Single Development Team Undermine Decentralization (https://gov.uniswap.org/t/secs-2026-guidance-does-reliance-on-a-single-development-team-undermine-decentralization/26351)",
+        "[Temp Check] Protocol Fee Expansion: v4 on Five More Chains (https://gov.uniswap.org/t/temp-check-protocol-fee-expansion-v4-on-five-more-chains/26349)",
+        "[Temp Check] Upgrade the v4 Protocol Fee System (https://gov.uniswap.org/t/temp-check-upgrade-the-v4-protocol-fee-system/26348)",
+        "[Temp Check] Upgrade VolatilePair hook and update X Layer Releaser (https://gov.uniswap.org/t/temp-check-upgrade-volatilepair-hook-and-update-x-layer-releaser/26337)",
+        "URC-5: Token Venue Policy (https://gov.uniswap.org/t/urc-5-token-venue-policy/26307)"
+      ]
+    },
+    "errors": []
+  },
+  "analysis": {
+    "headline": {
+      "en": "UNI's 7-day bounce fades as structural net inflation (+2% annually) persists despite burns, with price stuck 19% below DAO's $5.96 fair value anchor.",
+      "zh": "UNI 七日反弹动能衰减，结构性净通胀（年化+2%）问题未解，价格较 DAO 自身 $5.96 公允价值标记低 19%。"
+    },
+    "stance": "neutral",
+    "confidence": "medium",
+    "keyChanges": [
+      {
+        "en": "Price rebounded +7.79% over 7 days but reversed -2.82% in 24h, suggesting momentum exhaustion on weak $6.41M volume.",
+        "zh": "价格 7 日反弹 +7.79% 但 24 小时回吐 -2.82%，成交量仅 $6.41M，显示动能衰竭。"
+      },
+      {
+        "en": "Net emission remains +2.03%/year (20M emitted vs 2M burned at current price), keeping sell pressure structural despite buyback program.",
+        "zh": "净增发率 +2.03%/年（2000 万排放 vs 当前价格仅回购销毁 200 万），回购机制未能抵消抛压。"
+      },
+      {
+        "en": "Two governance temp checks propose v4 protocol fee expansion to more chains and fee system upgrades, potentially boosting revenue capture.",
+        "zh": "两项治理提案推动 v4 协议费用扩展至更多链及费用系统升级，可能提升收入捕获能力。"
+      }
+    ],
+    "contrarianObservation": {
+      "en": "Bulls have a legitimate case: at $4.83, UNI trades 19% below the DAO's $5.96 burn cost—if protocol revenue doubles via v4 expansion, burn rate doubles too, flipping net inflation to deflation at this entry.",
+      "zh": "多头有合理逻辑：$4.83 较 DAO $5.96 回购成本低 19%，若 v4 扩展使协议收入翻倍，回购率同步翻倍，该价位可从净通胀转为通缩。"
+    },
+    "watchNext": [
+      {
+        "en": "Vote outcomes on v4 fee expansion temp checks—passage could materially increase protocol revenue and narrow inflation gap.",
+        "zh": "v4 费用扩展提案投票结果——通过可显著提升协议收入，缩小通胀差距。"
+      },
+      {
+        "en": "Price reaction at $5.96 level (DAO burn cost)—will it act as resistance or attract buyers treating it as fair value floor.",
+        "zh": "价格在 $5.96（DAO 回购成本）的反应——是阻力位还是作为公允价值底部吸引买盘。"
+      },
+      {
+        "en": "Protocol revenue trajectory vs burn rate—track if fee growth can outpace emissions at current price to flip sentiment.",
+        "zh": "协议收入走势 vs 销毁率——追踪费用增长能否在当前价格超越排放，扭转市场情绪。"
+      }
+    ],
+    "fullReasoning": {
+      "en": "UNI's 7-day +7.79% bounce is fading fast—down -2.82% in 24h on anemic $6.41M volume—suggesting relief rally exhaustion rather than trend reversal. The core issue remains structural: at $4.83 and $56.89M annualized protocol revenue, fee-switch burns capture only 2M UNI annually versus 20M emitted, leaving net inflation at +2.03%/year. This explains why the burn narrative fails to lift price—the buyback mechanism can't neutralize sell pressure at current revenue levels. The disconnect is stark: UNI trades 19% below the DAO's own $5.96 fair value mark from the 100M treasury burn. Either the DAO overpaid, or the market is mispricing current risk. Governance activity offers a path forward—two temp checks propose v4 fee expansion to additional chains and upgraded fee systems. If enacted, protocol revenue could materially increase, narrowing or closing the net inflation gap. But that's execution risk, not certainty. Derivatives show no conviction: neutral funding, modest $30.34M OI, 1.71 L/S ratio elevated but not euphoric. The technical setup is dead zone—above $4 institutional accumulation floor, below $5.96 fair value ceiling. Without a catalyst (revenue surge or governance breakthrough), expect range-bound chop. Downside protected by cost anchors; upside capped by inflation reality. This is a show-me market waiting for proof that burns can outpace emissions.",
+      "zh": "UNI 七日 +7.79% 反弹迅速降温，24 小时回吐 -2.82%，成交量仅 $6.41M，显示这是超跌后的技术性修复而非趋势反转。核心问题仍未解决：当前价格 $4.83、协议年化收入 $5689 万的情况下，费用开关机制年化仅能回购销毁 200 万枚 UNI，而固定排放为 2000 万枚，净通胀率 +2.03%/年。这解释了为何销毁叙事未能推动价格——回购机制无法在当前收入水平下抵消抛压。市场存在明显定价分歧：UNI 较 DAO 在 1 亿枚国库回购中隐含的 $5.96 公允价值低 19%。要么 DAO 高估了价值，要么市场错误定价了当前风险。治理层面出现转机——两项温度检查提案推动 v4 协议费用扩展至更多链并升级费用系统。若落地，协议收入可能大幅提升，缩小甚至消除净通胀差距。但这是执行风险，非确定性。衍生品市场缺乏方向性：资金费率中性，未平仓合约 $3034 万规模适中，多空比 1.71 偏多但未达狂热。技术面陷入僵局——上方受困于 $5.96 公允价值天花板，下方有 $4 机构建仓区支撑。在缺乏催化剂（收入激增或治理突破）的情况下，预计区间震荡。下行风险受成本锚点保护，上行空间受通胀现实压制。这是一个拿数据说话的市场，等待回购能超越排放的实证。"
+    }
+  },
+  "savedAt": "2026-12-02T05:45:58.254Z"
+}
