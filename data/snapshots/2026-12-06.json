@@ -1,0 +1,101 @@
+{
+  "snapshot": {
+    "timestamp": "2026-12-06T17:04:51.748Z",
+    "dateISO": "2026-12-06",
+    "market": {
+      "priceUsd": 4.034,
+      "priceChange24hPct": 9.174560216508794,
+      "priceChange7dPct": -12.247117685447042,
+      "volume24hUsd": 7485803.501843547,
+      "marketCapUsd": 2445277511,
+      "fdvUsd": 3567312265,
+      "ath": 44.92,
+      "athChangePct": -91.02504
+    },
+    "protocol": {
+      "tvlUsd": 2516010251,
+      "tvlChange7dPct": -22.251265225484516,
+      "fees24hUsd": 5518513,
+      "fees7dUsd": 19653053.59,
+      "revenue24hUsd": 869680,
+      "revenue7dUsd": 2637138,
+      "unichainTvlUsd": 16830924.8899558
+    },
+    "onChain": {
+      "totalSupply": 1000000000,
+      "circulatingSupply": 884676418.7861971,
+      "burnedTotal": 115323581.21380293,
+      "treasuryBalance": 262247996.305835,
+      "top10ConcentrationPct": null,
+      "newBurns24h": null
+    },
+    "derivatives": {
+      "openInterestUsd": 18695694.528,
+      "fundingRatePct": -0.00168264879284,
+      "longShortRatio": 1.76,
+      "liquidations24hUsd": null
+    },
+    "crossMarket": {
+      "ethPriceUsd": 1449.31,
+      "uniEthRatio": 0.002783393476895902,
+      "btcDominance": 54.65831834027712,
+      "defiTvlUsd": 58583738922.782265
+    },
+    "governance": {
+      "activeProposals": [],
+      "recentDiscussion": [
+        "Everyday UNI holders and delegation: what they don't realize, from the wallet-support side (https://gov.uniswap.org/t/everyday-uni-holders-and-delegation-what-they-dont-realize-from-the-wallet-support-side/26377)",
+        "SEC's 2026 Guidance: Does Reliance on a Single Development Team Undermine Decentralization (https://gov.uniswap.org/t/secs-2026-guidance-does-reliance-on-a-single-development-team-undermine-decentralization/26351)",
+        "[Temp Check] Protocol Fee Expansion: v4 on Five More Chains (https://gov.uniswap.org/t/temp-check-protocol-fee-expansion-v4-on-five-more-chains/26349)",
+        "[Temp Check] Upgrade the v4 Protocol Fee System (https://gov.uniswap.org/t/temp-check-upgrade-the-v4-protocol-fee-system/26348)",
+        "[Temp Check] Upgrade VolatilePair hook and update X Layer Releaser (https://gov.uniswap.org/t/temp-check-upgrade-volatilepair-hook-and-update-x-layer-releaser/26337)"
+      ]
+    },
+    "errors": []
+  },
+  "analysis": {
+    "headline": {
+      "en": "UNI bounces 9% but TVL crashes 22% in one week; still net inflationary at +1.61%/year despite burns, trading 32% below DAO's own $5.96 cost basis.",
+      "zh": "UNI反弹9%但TVL一周暴跌22%；尽管回购销毁，年净增发率仍达+1.61%，当前价格较DAO自身$5.96成本基准低32%"
+    },
+    "stance": "bearish",
+    "confidence": "medium",
+    "keyChanges": [
+      {
+        "en": "TVL collapsed 22.25% in 7 days to $2.52B — severe capital flight from Uniswap protocol",
+        "zh": "TVL七日暴跌22.25%至25.2亿美元——Uniswap协议遭遇严重资本外逃"
+      },
+      {
+        "en": "Net emission remains +14.2M UNI/year (+1.61% inflation) — annual burns of 5.79M UNI insufficient to offset 20M emission",
+        "zh": "年净增发仍达1420万枚UNI(+1.61%通胀)——年回购销毁579万枚不足以抵消2000万枚释放"
+      },
+      {
+        "en": "Price bounced 9.17% to $4.03 but remains 32% below treasury's $5.96 burn cost basis — trading below DAO's own fair value mark",
+        "zh": "价格反弹9.17%至$4.03，但仍较国库$5.96回购成本基准低32%——低于DAO自身公允价值标记交易"
+      }
+    ],
+    "contrarianObservation": {
+      "en": "Smart money could be accumulating here: $4.03 is 32% below the DAO's own $5.96 burn cost basis. When the treasury was willing to burn 100M UNI at $5.96, they effectively anchored internal fair value. Any institutional player knows sub-$6 UNI trades at a discount to the protocol's self-marked valuation. TVL bleeding could stabilize as crypto finds a bottom, and with fees still strong at $5.52M/day, one governance catalyst (real-yield RFC) could trigger a 50%+ snapback to the $6 level.",
+      "zh": "聪明资金可能正在此建仓：$4.03较DAO自身$5.96回购成本基准低32%。当国库愿意以$5.96销毁1亿枚UNI时，实际上锚定了内在公允价值。任何机构玩家都明白，低于$6的UNI正以折扣价交易于协议自我标记的估值。TVL流血可能随加密市场触底而稳定，且日费用仍强劲于552万美元，一个治理催化剂(真实收益RFC)就能触发50%+的反弹至$6水平"
+    },
+    "watchNext": [
+      {
+        "en": "TVL stabilization vs continued bleeding — monitor if $2B level holds or breaks",
+        "zh": "TVL企稳vs持续流血——监测20亿美元关口能否守住"
+      },
+      {
+        "en": "Real-yield staking RFC emergence in governance forums — the only catalyst that changes valuation paradigm",
+        "zh": "真实收益质押RFC是否出现在治理论坛——唯一能改变估值范式的催化剂"
+      },
+      {
+        "en": "Net emission breakeven price — needs $6.95+ for buybacks to exceed emissions and flip deflationary",
+        "zh": "净增发盈亏平衡价格——需升破$6.95才能使回购超过释放并转为通缩"
+      }
+    ],
+    "fullReasoning": {
+      "en": "UNI's 9% bounce is noise within a structural downtrend. The critical issue remains: protocol burns only 5.79M UNI annually while emitting 20M, creating +1.61% net inflation that dilutes holders. The 22% TVL collapse in one week (from ~$3.24B to $2.52B) signals capital flight, driven by broader DeFi weakness and 54.66% BTC dominance suffocating alts. However, $4.03 sits at a meaningful floor. The DAO burned 100M UNI at an implied $5.96 cost—essentially marking fair value. Trading 32% below that places price in the institutional accumulation zone. Protocol fundamentals remain intact: $5.52M daily fees, $869K daily revenue, healthy derivatives (zero funding, low OI means no forced selling). The bull case requires one catalyst: a real-yield staking RFC. Without it, UNI stays a governance token with terminal inflation. Two fee-system upgrades are in temp check, but these optimize existing revenue without changing the valuation paradigm. Until real-yield appears in governance, buyers catch a falling knife. The 1.76 long/short ratio shows retail leaning long—a contrarian sell signal. Verdict: tactical bounce to $5-6 possible, but structurally bearish until governance addresses net inflation or real-yield staking.",
+      "zh": "UNI的9%反弹只是结构性下跌中的噪音。核心问题未变：协议年回购销毁仅579万枚UNI，而年释放2000万枚，造成+1.61%净增发稀释持有者。一周内TVL暴跌22%(从约32.4亿美元降至25.2亿美元)标志资本外逃，由更广泛的DeFi疲软和54.66% BTC主导率压制山寨币所驱动。然而$4.03位于有意义的底部。DAO以隐含$5.96成本销毁1亿枚UNI，实际上标记了公允价值。较此低32%将价格置于机构建仓区。协议基本面完好：日费用552万美元，日收入86.97万美元，衍生品健康(零资金费率，低持仓量意味无强制卖压)。做多逻辑需要一个催化剂：真实收益质押RFC。没有它，UNI仍是终端通胀的治理代币。两项费用系统升级正在温度检查，但这些只优化现有收入，不改变估值范式。在真实收益出现在治理议程前，买家是接飞刀。1.76多空比显示散户偏多——反向卖出信号。结论：技术性反弹至$5-6可能，但在治理解决净增发或推出真实收益质押前结构性看跌"
+    }
+  },
+  "savedAt": "2026-12-06T17:05:41.568Z"
+}
