@@ -1,45 +1,45 @@
 {
   "snapshot": {
-    "timestamp": "2026-12-06T17:04:51.748Z",
-    "dateISO": "2026-12-06",
+    "timestamp": "2026-12-07T21:50:42.648Z",
+    "dateISO": "2026-12-07",
     "market": {
-      "priceUsd": 4.034,
-      "priceChange24hPct": 9.174560216508794,
-      "priceChange7dPct": -12.247117685447042,
-      "volume24hUsd": 7485803.501843547,
-      "marketCapUsd": 2445277511,
-      "fdvUsd": 3567312265,
+      "priceUsd": 3.934,
+      "priceChange24hPct": -2.4305555555555522,
+      "priceChange7dPct": -20.557350565428106,
+      "volume24hUsd": 7556292.53856996,
+      "marketCapUsd": 2383089647,
+      "fdvUsd": 3476704430,
       "ath": 44.92,
-      "athChangePct": -91.02504
+      "athChangePct": -91.25004
     },
     "protocol": {
-      "tvlUsd": 2516010251,
-      "tvlChange7dPct": -22.251265225484516,
-      "fees24hUsd": 5518513,
-      "fees7dUsd": 19653053.59,
-      "revenue24hUsd": 869680,
-      "revenue7dUsd": 2637138,
-      "unichainTvlUsd": 16830924.8899558
+      "tvlUsd": 2614696288,
+      "tvlChange7dPct": -10.733875467928614,
+      "fees24hUsd": 1861544,
+      "fees7dUsd": 20602461.09,
+      "revenue24hUsd": 244797,
+      "revenue7dUsd": 2788427,
+      "unichainTvlUsd": 16593160.880830152
     },
     "onChain": {
       "totalSupply": 1000000000,
-      "circulatingSupply": 884676418.7861971,
-      "burnedTotal": 115323581.21380293,
+      "circulatingSupply": 884616418.7861971,
+      "burnedTotal": 115383581.21380293,
       "treasuryBalance": 262247996.305835,
       "top10ConcentrationPct": null,
       "newBurns24h": null
     },
     "derivatives": {
-      "openInterestUsd": 18695694.528,
-      "fundingRatePct": -0.00168264879284,
-      "longShortRatio": 1.76,
+      "openInterestUsd": 18800899.92,
+      "fundingRatePct": 0.00691216441177,
+      "longShortRatio": 1.71,
       "liquidations24hUsd": null
     },
     "crossMarket": {
-      "ethPriceUsd": 1449.31,
-      "uniEthRatio": 0.002783393476895902,
-      "btcDominance": 54.65831834027712,
-      "defiTvlUsd": 58583738922.782265
+      "ethPriceUsd": 1449.54,
+      "uniEthRatio": 0.0027139644300950647,
+      "btcDominance": 54.391721553949054,
+      "defiTvlUsd": 59274324590.551315
     },
     "governance": {
       "activeProposals": [],
@@ -55,47 +55,47 @@
   },
   "analysis": {
     "headline": {
-      "en": "UNI bounces 9% but TVL crashes 22% in one week; still net inflationary at +1.61%/year despite burns, trading 32% below DAO's own $5.96 cost basis.",
-      "zh": "UNI反弹9%但TVL一周暴跌22%；尽管回购销毁，年净增发率仍达+1.61%，当前价格较DAO自身$5.96成本基准低32%"
+      "en": "UNI trades 34% below treasury's own burn cost as net inflation persists despite buyback narrative",
+      "zh": "UNI 较 DAO 国库销毁成本低 34%，回购叙事下净通胀问题持续"
     },
     "stance": "bearish",
     "confidence": "medium",
     "keyChanges": [
       {
-        "en": "TVL collapsed 22.25% in 7 days to $2.52B — severe capital flight from Uniswap protocol",
-        "zh": "TVL七日暴跌22.25%至25.2亿美元——Uniswap协议遭遇严重资本外逃"
+        "en": "Price crashed 20.56% in 7 days to $3.93, now 34% below the $5.96 treasury burn cost anchor",
+        "zh": "价格 7 日暴跌 20.56% 至 3.93 美元，较国库 5.96 美元销毁成本锚定价低 34%"
       },
       {
-        "en": "Net emission remains +14.2M UNI/year (+1.61% inflation) — annual burns of 5.79M UNI insufficient to offset 20M emission",
-        "zh": "年净增发仍达1420万枚UNI(+1.61%通胀)——年回购销毁579万枚不足以抵消2000万枚释放"
+        "en": "Net inflation persists at +13.72M UNI/year (+1.55% supply growth) as buybacks only offset 6.28M of 20M annual emissions",
+        "zh": "净通胀率维持在年化 +1372 万枚(+1.55%)，回购仅能抵消 2000 万枚年释放量中的 628 万枚"
       },
       {
-        "en": "Price bounced 9.17% to $4.03 but remains 32% below treasury's $5.96 burn cost basis — trading below DAO's own fair value mark",
-        "zh": "价格反弹9.17%至$4.03，但仍较国库$5.96回购成本基准低32%——低于DAO自身公允价值标记交易"
+        "en": "TVL dropped 10.73% to $2.61B in 7 days while protocol revenue remains strong at $145.4M annualized",
+        "zh": "TVL 7 日下降 10.73% 至 26.1 亿美元，但协议收入维持强劲的年化 1.454 亿美元"
       }
     ],
     "contrarianObservation": {
-      "en": "Smart money could be accumulating here: $4.03 is 32% below the DAO's own $5.96 burn cost basis. When the treasury was willing to burn 100M UNI at $5.96, they effectively anchored internal fair value. Any institutional player knows sub-$6 UNI trades at a discount to the protocol's self-marked valuation. TVL bleeding could stabilize as crypto finds a bottom, and with fees still strong at $5.52M/day, one governance catalyst (real-yield RFC) could trigger a 50%+ snapback to the $6 level.",
-      "zh": "聪明资金可能正在此建仓：$4.03较DAO自身$5.96回购成本基准低32%。当国库愿意以$5.96销毁1亿枚UNI时，实际上锚定了内在公允价值。任何机构玩家都明白，低于$6的UNI正以折扣价交易于协议自我标记的估值。TVL流血可能随加密市场触底而稳定，且日费用仍强劲于552万美元，一个治理催化剂(真实收益RFC)就能触发50%+的反弹至$6水平"
+      "en": "At $3.93, UNI offers 6.1% protocol revenue yield ($145M/$2.38B mcap) on a best-in-class DEX, trading at sophisticated players' cost basis; if v4 fee expansion and real-yield governance resurface in Q1, this becomes a DCF asset at a 34% discount to the DAO's recent valuation—a setup for patient governance-surprise longs, not momentum shorts",
+      "zh": "当前 3.93 美元价位下 UNI 提供 6.1% 的协议收入收益率(1.45 亿美元收入/23.8 亿美元市值)，处于头部 DEX 且位于机构成本区；若 v4 费用扩展和实际收益转型在 Q1 重启，这将成为一个以 DAO 近期估值 34% 折价交易的现金流资产——适合耐心等待治理惊喜的多头布局，而非动量空头"
     },
     "watchNext": [
       {
-        "en": "TVL stabilization vs continued bleeding — monitor if $2B level holds or breaks",
-        "zh": "TVL企稳vs持续流血——监测20亿美元关口能否守住"
+        "en": "Any governance discussion of real-yield pivot (buyback-to-stakers redirect)—the single most important variable for valuation regime shift",
+        "zh": "任何关于实际收益转型(回购转向质押者分配)的治理讨论——这是估值模式转换的唯一关键变量"
       },
       {
-        "en": "Real-yield staking RFC emergence in governance forums — the only catalyst that changes valuation paradigm",
-        "zh": "真实收益质押RFC是否出现在治理论坛——唯一能改变估值范式的催化剂"
+        "en": "Whether price holds $3.50 technical support (retail capitulation zone floor) or breaks to new lows",
+        "zh": "价格能否守住 3.50 美元技术支撑位(散户投降区下沿)，或跌破创新低"
       },
       {
-        "en": "Net emission breakeven price — needs $6.95+ for buybacks to exceed emissions and flip deflationary",
-        "zh": "净增发盈亏平衡价格——需升破$6.95才能使回购超过释放并转为通缩"
+        "en": "v4 protocol fee expansion votes on five new chains—could materially boost revenue and narrow the net-inflation gap",
+        "zh": "v4 协议费用扩展至五条新链的投票进展——可能显著提升收入并收窄净通胀缺口"
       }
     ],
     "fullReasoning": {
-      "en": "UNI's 9% bounce is noise within a structural downtrend. The critical issue remains: protocol burns only 5.79M UNI annually while emitting 20M, creating +1.61% net inflation that dilutes holders. The 22% TVL collapse in one week (from ~$3.24B to $2.52B) signals capital flight, driven by broader DeFi weakness and 54.66% BTC dominance suffocating alts. However, $4.03 sits at a meaningful floor. The DAO burned 100M UNI at an implied $5.96 cost—essentially marking fair value. Trading 32% below that places price in the institutional accumulation zone. Protocol fundamentals remain intact: $5.52M daily fees, $869K daily revenue, healthy derivatives (zero funding, low OI means no forced selling). The bull case requires one catalyst: a real-yield staking RFC. Without it, UNI stays a governance token with terminal inflation. Two fee-system upgrades are in temp check, but these optimize existing revenue without changing the valuation paradigm. Until real-yield appears in governance, buyers catch a falling knife. The 1.76 long/short ratio shows retail leaning long—a contrarian sell signal. Verdict: tactical bounce to $5-6 possible, but structurally bearish until governance addresses net inflation or real-yield staking.",
-      "zh": "UNI的9%反弹只是结构性下跌中的噪音。核心问题未变：协议年回购销毁仅579万枚UNI，而年释放2000万枚，造成+1.61%净增发稀释持有者。一周内TVL暴跌22%(从约32.4亿美元降至25.2亿美元)标志资本外逃，由更广泛的DeFi疲软和54.66% BTC主导率压制山寨币所驱动。然而$4.03位于有意义的底部。DAO以隐含$5.96成本销毁1亿枚UNI，实际上标记了公允价值。较此低32%将价格置于机构建仓区。协议基本面完好：日费用552万美元，日收入86.97万美元，衍生品健康(零资金费率，低持仓量意味无强制卖压)。做多逻辑需要一个催化剂：真实收益质押RFC。没有它，UNI仍是终端通胀的治理代币。两项费用系统升级正在温度检查，但这些只优化现有收入，不改变估值范式。在真实收益出现在治理议程前，买家是接飞刀。1.76多空比显示散户偏多——反向卖出信号。结论：技术性反弹至$5-6可能，但在治理解决净增发或推出真实收益质押前结构性看跌"
+      "en": "UNI sits in structural no-man's-land. The protocol is healthy—$145M annualized revenue, $2.61B TVL, $1.86M daily fees—but the token design remains broken. At $3.93, buybacks can only retire 6.28M UNI annually while emissions inject 20M, leaving net inflation at +1.55%. The burn narrative that followed the 100M treasury burn at $5.96 has failed to overcome this math. Price now trades 34% below the DAO's own fair value mark, suggesting either the treasury overpaid or the market is pricing in permanent inflation drag. The 7-day -20.56% drawdown and -10.73% TVL decline confirm negative momentum. More concerning: governance is silent on the only reform that matters—the real-yield pivot. Without redirecting buybacks to stakers, UNI remains a reflexive governance token competing in risk-off macro where BTC dominance exceeds 54%. Volume of $7.56M on $2.38B float (0.3% turnover) and $18.8M open interest show no conviction either way. The bearish case is structural, not cyclical. However, sophisticated money rarely sells at cost basis. If v4 fee expansion passes and real-yield resurfaces in Q1, $3.93 offers a governance-surprise bet on a best-in-class DEX trading at 6.1% revenue yield and 34% below recent treasury marks.",
+      "zh": "UNI 处于结构性困境。协议健康度良好——年化收入 1.45 亿美元、TVL 26.1 亿美元、日费用 186 万美元——但代币设计依然存在缺陷。在 3.93 美元价位下，回购每年仅能销毁 628 万枚 UNI，而释放量为 2000 万枚，导致净通胀率为 +1.55%。国库以 5.96 美元销毁 1 亿枚后的「销毁叙事」未能扭转这一数学困局。当前价格较 DAO 自身标定的公允价值低 34%，意味着要么国库支付过高，要么市场已将永久通胀拖累计价在内。7 日 -20.56% 回撤和 TVL -10.73% 下降确认负面动量。更令人担忧的是：治理层面对唯一重要的改革——实际收益转型——保持沉默。若不将回购重定向至质押者，UNI 仍是一个反身性治理代币，在 BTC 主导率超 54% 的避险宏观中竞争力有限。7.56 百万美元成交量占 23.8 亿美元流通市值的 0.3%，1880 万美元未平仓合约显示多空双方均无信念。空头逻辑是结构性而非周期性的。但机构资金很少在成本线抛售。若 v4 费用扩展通过且实际收益议题在 Q1 重启，3.93 美元提供了一个治理惊喜押注机会：头部 DEX 以 6.1% 收入收益率、较国库近期估值 34% 折价交易。"
     }
   },
-  "savedAt": "2026-12-06T17:05:41.568Z"
+  "savedAt": "2026-12-07T21:51:27.632Z"
 }

@@ -1,0 +1,101 @@
+{
+  "snapshot": {
+    "timestamp": "2026-12-07T21:50:42.648Z",
+    "dateISO": "2026-12-07",
+    "market": {
+      "priceUsd": 3.934,
+      "priceChange24hPct": -2.4305555555555522,
+      "priceChange7dPct": -20.557350565428106,
+      "volume24hUsd": 7556292.53856996,
+      "marketCapUsd": 2383089647,
+      "fdvUsd": 3476704430,
+      "ath": 44.92,
+      "athChangePct": -91.25004
+    },
+    "protocol": {
+      "tvlUsd": 2614696288,
+      "tvlChange7dPct": -10.733875467928614,
+      "fees24hUsd": 1861544,
+      "fees7dUsd": 20602461.09,
+      "revenue24hUsd": 244797,
+      "revenue7dUsd": 2788427,
+      "unichainTvlUsd": 16593160.880830152
+    },
+    "onChain": {
+      "totalSupply": 1000000000,
+      "circulatingSupply": 884616418.7861971,
+      "burnedTotal": 115383581.21380293,
+      "treasuryBalance": 262247996.305835,
+      "top10ConcentrationPct": null,
+      "newBurns24h": null
+    },
+    "derivatives": {
+      "openInterestUsd": 18800899.92,
+      "fundingRatePct": 0.00691216441177,
+      "longShortRatio": 1.71,
+      "liquidations24hUsd": null
+    },
+    "crossMarket": {
+      "ethPriceUsd": 1449.54,
+      "uniEthRatio": 0.0027139644300950647,
+      "btcDominance": 54.391721553949054,
+      "defiTvlUsd": 59274324590.551315
+    },
+    "governance": {
+      "activeProposals": [],
+      "recentDiscussion": [
+        "Everyday UNI holders and delegation: what they don't realize, from the wallet-support side (https://gov.uniswap.org/t/everyday-uni-holders-and-delegation-what-they-dont-realize-from-the-wallet-support-side/26377)",
+        "SEC's 2026 Guidance: Does Reliance on a Single Development Team Undermine Decentralization (https://gov.uniswap.org/t/secs-2026-guidance-does-reliance-on-a-single-development-team-undermine-decentralization/26351)",
+        "[Temp Check] Protocol Fee Expansion: v4 on Five More Chains (https://gov.uniswap.org/t/temp-check-protocol-fee-expansion-v4-on-five-more-chains/26349)",
+        "[Temp Check] Upgrade the v4 Protocol Fee System (https://gov.uniswap.org/t/temp-check-upgrade-the-v4-protocol-fee-system/26348)",
+        "[Temp Check] Upgrade VolatilePair hook and update X Layer Releaser (https://gov.uniswap.org/t/temp-check-upgrade-volatilepair-hook-and-update-x-layer-releaser/26337)"
+      ]
+    },
+    "errors": []
+  },
+  "analysis": {
+    "headline": {
+      "en": "UNI trades 34% below treasury's own burn cost as net inflation persists despite buyback narrative",
+      "zh": "UNI 较 DAO 国库销毁成本低 34%，回购叙事下净通胀问题持续"
+    },
+    "stance": "bearish",
+    "confidence": "medium",
+    "keyChanges": [
+      {
+        "en": "Price crashed 20.56% in 7 days to $3.93, now 34% below the $5.96 treasury burn cost anchor",
+        "zh": "价格 7 日暴跌 20.56% 至 3.93 美元，较国库 5.96 美元销毁成本锚定价低 34%"
+      },
+      {
+        "en": "Net inflation persists at +13.72M UNI/year (+1.55% supply growth) as buybacks only offset 6.28M of 20M annual emissions",
+        "zh": "净通胀率维持在年化 +1372 万枚(+1.55%)，回购仅能抵消 2000 万枚年释放量中的 628 万枚"
+      },
+      {
+        "en": "TVL dropped 10.73% to $2.61B in 7 days while protocol revenue remains strong at $145.4M annualized",
+        "zh": "TVL 7 日下降 10.73% 至 26.1 亿美元，但协议收入维持强劲的年化 1.454 亿美元"
+      }
+    ],
+    "contrarianObservation": {
+      "en": "At $3.93, UNI offers 6.1% protocol revenue yield ($145M/$2.38B mcap) on a best-in-class DEX, trading at sophisticated players' cost basis; if v4 fee expansion and real-yield governance resurface in Q1, this becomes a DCF asset at a 34% discount to the DAO's recent valuation—a setup for patient governance-surprise longs, not momentum shorts",
+      "zh": "当前 3.93 美元价位下 UNI 提供 6.1% 的协议收入收益率(1.45 亿美元收入/23.8 亿美元市值)，处于头部 DEX 且位于机构成本区；若 v4 费用扩展和实际收益转型在 Q1 重启，这将成为一个以 DAO 近期估值 34% 折价交易的现金流资产——适合耐心等待治理惊喜的多头布局，而非动量空头"
+    },
+    "watchNext": [
+      {
+        "en": "Any governance discussion of real-yield pivot (buyback-to-stakers redirect)—the single most important variable for valuation regime shift",
+        "zh": "任何关于实际收益转型(回购转向质押者分配)的治理讨论——这是估值模式转换的唯一关键变量"
+      },
+      {
+        "en": "Whether price holds $3.50 technical support (retail capitulation zone floor) or breaks to new lows",
+        "zh": "价格能否守住 3.50 美元技术支撑位(散户投降区下沿)，或跌破创新低"
+      },
+      {
+        "en": "v4 protocol fee expansion votes on five new chains—could materially boost revenue and narrow the net-inflation gap",
+        "zh": "v4 协议费用扩展至五条新链的投票进展——可能显著提升收入并收窄净通胀缺口"
+      }
+    ],
+    "fullReasoning": {
+      "en": "UNI sits in structural no-man's-land. The protocol is healthy—$145M annualized revenue, $2.61B TVL, $1.86M daily fees—but the token design remains broken. At $3.93, buybacks can only retire 6.28M UNI annually while emissions inject 20M, leaving net inflation at +1.55%. The burn narrative that followed the 100M treasury burn at $5.96 has failed to overcome this math. Price now trades 34% below the DAO's own fair value mark, suggesting either the treasury overpaid or the market is pricing in permanent inflation drag. The 7-day -20.56% drawdown and -10.73% TVL decline confirm negative momentum. More concerning: governance is silent on the only reform that matters—the real-yield pivot. Without redirecting buybacks to stakers, UNI remains a reflexive governance token competing in risk-off macro where BTC dominance exceeds 54%. Volume of $7.56M on $2.38B float (0.3% turnover) and $18.8M open interest show no conviction either way. The bearish case is structural, not cyclical. However, sophisticated money rarely sells at cost basis. If v4 fee expansion passes and real-yield resurfaces in Q1, $3.93 offers a governance-surprise bet on a best-in-class DEX trading at 6.1% revenue yield and 34% below recent treasury marks.",
+      "zh": "UNI 处于结构性困境。协议健康度良好——年化收入 1.45 亿美元、TVL 26.1 亿美元、日费用 186 万美元——但代币设计依然存在缺陷。在 3.93 美元价位下，回购每年仅能销毁 628 万枚 UNI，而释放量为 2000 万枚，导致净通胀率为 +1.55%。国库以 5.96 美元销毁 1 亿枚后的「销毁叙事」未能扭转这一数学困局。当前价格较 DAO 自身标定的公允价值低 34%，意味着要么国库支付过高，要么市场已将永久通胀拖累计价在内。7 日 -20.56% 回撤和 TVL -10.73% 下降确认负面动量。更令人担忧的是：治理层面对唯一重要的改革——实际收益转型——保持沉默。若不将回购重定向至质押者，UNI 仍是一个反身性治理代币，在 BTC 主导率超 54% 的避险宏观中竞争力有限。7.56 百万美元成交量占 23.8 亿美元流通市值的 0.3%，1880 万美元未平仓合约显示多空双方均无信念。空头逻辑是结构性而非周期性的。但机构资金很少在成本线抛售。若 v4 费用扩展通过且实际收益议题在 Q1 重启，3.93 美元提供了一个治理惊喜押注机会：头部 DEX 以 6.1% 收入收益率、较国库近期估值 34% 折价交易。"
+    }
+  },
+  "savedAt": "2026-12-07T21:51:27.632Z"
+}
