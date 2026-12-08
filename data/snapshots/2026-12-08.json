@@ -1,0 +1,101 @@
+{
+  "snapshot": {
+    "timestamp": "2026-12-08T20:22:30.501Z",
+    "dateISO": "2026-12-08",
+    "market": {
+      "priceUsd": 3.866,
+      "priceChange24hPct": -1.977687626774844,
+      "priceChange7dPct": -20.469039292326677,
+      "volume24hUsd": 4480127.154175341,
+      "marketCapUsd": 2342181041,
+      "fdvUsd": 3417093517,
+      "ath": 44.92,
+      "athChangePct": -91.39968
+    },
+    "protocol": {
+      "tvlUsd": 2595636729,
+      "tvlChange7dPct": -11.338755215322475,
+      "fees24hUsd": 1810571,
+      "fees7dUsd": 20701487.09,
+      "revenue24hUsd": 247640,
+      "revenue7dUsd": 2823131,
+      "unichainTvlUsd": 16481516.684761958
+    },
+    "onChain": {
+      "totalSupply": 1000000000,
+      "circulatingSupply": 884572418.7861971,
+      "burnedTotal": 115427581.21380293,
+      "treasuryBalance": 262247996.305835,
+      "top10ConcentrationPct": null,
+      "newBurns24h": null
+    },
+    "derivatives": {
+      "openInterestUsd": 18946621.68,
+      "fundingRatePct": 0.01,
+      "longShortRatio": 1.69,
+      "liquidations24hUsd": null
+    },
+    "crossMarket": {
+      "ethPriceUsd": 1438.07,
+      "uniEthRatio": 0.0026883253249146426,
+      "btcDominance": 54.48373759269457,
+      "defiTvlUsd": 59124974961.091286
+    },
+    "governance": {
+      "activeProposals": [],
+      "recentDiscussion": [
+        "Everyday UNI holders and delegation: what they don't realize, from the wallet-support side (https://gov.uniswap.org/t/everyday-uni-holders-and-delegation-what-they-dont-realize-from-the-wallet-support-side/26377)",
+        "SEC's 2026 Guidance: Does Reliance on a Single Development Team Undermine Decentralization (https://gov.uniswap.org/t/secs-2026-guidance-does-reliance-on-a-single-development-team-undermine-decentralization/26351)",
+        "[Temp Check] Protocol Fee Expansion: v4 on Five More Chains (https://gov.uniswap.org/t/temp-check-protocol-fee-expansion-v4-on-five-more-chains/26349)",
+        "[Temp Check] Upgrade the v4 Protocol Fee System (https://gov.uniswap.org/t/temp-check-upgrade-the-v4-protocol-fee-system/26348)",
+        "[Temp Check] Upgrade VolatilePair hook and update X Layer Releaser (https://gov.uniswap.org/t/temp-check-upgrade-volatilepair-hook-and-update-x-layer-releaser/26337)"
+      ]
+    },
+    "errors": []
+  },
+  "analysis": {
+    "headline": {
+      "en": "UNI breaks critical support amid 20% weekly dump and persistent net inflation despite burn mechanism",
+      "zh": "UNI跌破关键支撑，周跌20%，尽管启动销毁机制仍呈净通胀状态"
+    },
+    "stance": "bearish",
+    "confidence": "medium",
+    "keyChanges": [
+      {
+        "en": "Price crashed 20.47% over 7 days to $3.866, breaking below $4 support and nearing retail capitulation zone",
+        "zh": "价格7日暴跌20.47%至3.866美元，跌破4美元支撑位，逼近散户投降区间"
+      },
+      {
+        "en": "TVL declined 11.34% to $2.60B in one week, signaling accelerating capital outflow from the protocol",
+        "zh": "TVL一周内下跌11.34%至26亿美元，协议资金外流加速"
+      },
+      {
+        "en": "Net annual inflation persists at +1.53% despite fee switch: 6.5M UNI burned vs 20M emitted, leaving 13.5M net emission",
+        "zh": "尽管开启费用开关，年化净通胀率仍为+1.53%：销毁650万枚vs释放2000万枚，净增1350万枚"
+      }
+    ],
+    "contrarianObservation": {
+      "en": "Current price of $3.866 trades 35% below the treasury's implied fair value mark of $5.96 (100M UNI burn cost). If the DAO had any competence in that decision, this represents structural undervaluation. Additionally, protocol revenue only needs to roughly double from current $147M to flip UNI from net inflationary to net deflationary at this price, making fee expansion proposals critical catalysts.",
+      "zh": "当前价格3.866美元较财政部隐含公允价值5.96美元（1亿枚UNI销毁成本）折价35%。若DAO决策具备基本能力，当前价格即为结构性低估。此外，在当前价格水平下，协议收入仅需从现有1.47亿美元翻倍即可使UNI从净通胀转为净通缩，费用扩展提案因此成为关键催化剂"
+    },
+    "watchNext": [
+      {
+        "en": "Governance vote on v4 protocol fee expansion to five additional chains — could boost annualized revenue by 20-30% and narrow the inflation gap",
+        "zh": "v4协议费用扩展至五条新链的治理投票进展——可能使年化收入增长20-30%，缩小通胀缺口"
+      },
+      {
+        "en": "Price defense at $3.50 historical support — break below would signal complete retail capitulation and open path to sub-$3 retest",
+        "zh": "3.50美元历史支撑位防守情况——跌破将标志散户彻底投降，打开3美元下方的回测空间"
+      },
+      {
+        "en": "Any movement on real-yield/staking governance proposal — this is the structural regime change that transforms UNI valuation model from reflexive to DCF",
+        "zh": "真实收益/质押治理提案的任何进展——这是将UNI估值模型从反身性转向DCF现金流模型的结构性制度转变"
+      }
+    ],
+    "fullReasoning": {
+      "en": "UNI is in acute technical and structural distress. The 20% seven-day selloff broke the critical $4 support level and is now testing the $3.50-4.00 retail capitulation zone, trading 35% below the treasury's $5.96 burn-cost fair value mark. The core structural problem remains unresolved: despite the fee switch burn mechanism, UNI is net inflationary at +1.53% annually. At current price, the protocol's $25M annualized buyback budget only retires 6.5M UNI against 20M in fixed emissions, creating 13.5M net new supply yearly. This inflation headwind persists regardless of bullish narratives. Compounding the concern, TVL bled 11% in one week to $2.60B, indicating genuine capital flight rather than just price volatility. Derivatives markets show apathy, not panic: open interest of only $18.95M suggests the market doesn't care enough to aggressively short. However, two factors prevent a full capitulation call. First, protocol revenue of $147M annualized is real and meaningful—if the temp-check proposals to expand v4 fees to additional chains pass, revenue could increase 20-30%, potentially flipping the inflation dynamic at current prices. Second, the absence of active governance votes means the fundamental catalyst (real-yield distribution to stakers) remains dormant. Until that proposal advances, UNI stays trapped in a reflexive loop: weak price reduces buyback effectiveness, maintaining inflation pressure, which suppresses price further. The setup favors continued weakness, but the discount to treasury-marked value and low derivatives positioning suggest most weak hands have already exited. Near-term bias is bearish on structure, but tactically oversold.",
+      "zh": "UNI正处于技术面和结构性双重困境。7日20%的抛售跌破关键的4美元支撑位，目前正在测试3.50-4.00美元散户投降区间，较财政部5.96美元的销毁成本公允价值标记折价35%。核心结构性问题仍未解决：尽管启动了费用开关销毁机制，UNI年化净通胀率仍为+1.53%。在当前价格下，协议2500万美元的年化回购预算仅能销毁650万枚UNI，而固定释放2000万枚，每年净增1350万枚新供应。无论叙事多么乐观，这一通胀阻力始终存在。更令人担忧的是，TVL一周内流失11%至26亿美元，表明真实的资金外流而非单纯价格波动。衍生品市场呈现冷漠而非恐慌：仅1895万美元的未平仓合约显示市场甚至懒得大举做空。然而，两个因素使我们无法做出彻底投降的判断。首先，1.47亿美元的年化协议收入真实且可观——若v4费用扩展至更多链的温度检查提案通过，收入可能增长20-30%，在当前价格下有望扭转通胀动态。其次，当前无活跃治理投票意味着根本性催化剂（向质押者分配真实收益）仍处于休眠状态。在该提案推进前，UNI困于反身性循环：价格疲软削弱回购效力，维持通胀压力，进一步压制价格。整体格局利空延续，但相对财政部标记价值的折价以及低衍生品仓位显示大部分弱势资金已离场。近期结构性看跌，但战术层面超卖"
+    }
+  },
+  "savedAt": "2026-12-08T20:23:17.875Z"
+}
