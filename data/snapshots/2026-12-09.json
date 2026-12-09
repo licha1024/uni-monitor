@@ -1,0 +1,101 @@
+{
+  "snapshot": {
+    "timestamp": "2026-12-09T23:25:19.746Z",
+    "dateISO": "2026-12-09",
+    "market": {
+      "priceUsd": 3.926,
+      "priceChange24hPct": 1.7098445595854994,
+      "priceChange7dPct": -15.53356282271944,
+      "volume24hUsd": 8324584.204033688,
+      "marketCapUsd": 2380318472,
+      "fdvUsd": 3472899394,
+      "ath": 44.92,
+      "athChangePct": -91.25832
+    },
+    "protocol": {
+      "tvlUsd": 2646783113,
+      "tvlChange7dPct": -6.579822325286577,
+      "fees24hUsd": 1222541,
+      "fees7dUsd": 20056607.09,
+      "revenue24hUsd": 140352,
+      "revenue7dUsd": 2787997,
+      "unichainTvlUsd": 17278307.119054787
+    },
+    "onChain": {
+      "totalSupply": 1000000000,
+      "circulatingSupply": 884480418.7861971,
+      "burnedTotal": 115519581.21380293,
+      "treasuryBalance": 262247996.305835,
+      "top10ConcentrationPct": null,
+      "newBurns24h": null
+    },
+    "derivatives": {
+      "openInterestUsd": 18003482.126,
+      "fundingRatePct": 0.00025548938714,
+      "longShortRatio": 1.76,
+      "liquidations24hUsd": null
+    },
+    "crossMarket": {
+      "ethPriceUsd": 1508.92,
+      "uniEthRatio": 0.002601860933647907,
+      "btcDominance": 55.32729161320448,
+      "defiTvlUsd": 60355703701.03051
+    },
+    "governance": {
+      "activeProposals": [],
+      "recentDiscussion": [
+        "[Research & Mainnet Release] LiquidityShield Labs Releases 5-Part Quantitative Monograph Series (Papers I–V), 256-Bit Empirical Enclosures, and Non-Custodial Uniswap v4 Hook Ruleset Alignment (https://gov.uniswap.org/t/research-mainnet-release-liquidityshield-labs-releases-5-part-quantitative-monograph-series-papers-i-v-256-bit-empirical-enclosures-and-non-custodial-uniswap-v4-hook-ruleset-alignment/26380)",
+        "Everyday UNI holders and delegation: what they don't realize, from the wallet-support side (https://gov.uniswap.org/t/everyday-uni-holders-and-delegation-what-they-dont-realize-from-the-wallet-support-side/26377)",
+        "SEC's 2026 Guidance: Does Reliance on a Single Development Team Undermine Decentralization (https://gov.uniswap.org/t/secs-2026-guidance-does-reliance-on-a-single-development-team-undermine-decentralization/26351)",
+        "[Temp Check] Protocol Fee Expansion: v4 on Five More Chains (https://gov.uniswap.org/t/temp-check-protocol-fee-expansion-v4-on-five-more-chains/26349)",
+        "[Temp Check] Upgrade the v4 Protocol Fee System (https://gov.uniswap.org/t/temp-check-upgrade-the-v4-protocol-fee-system/26348)"
+      ]
+    },
+    "errors": []
+  },
+  "analysis": {
+    "headline": {
+      "en": "UNI trades 33% below treasury burn anchor at $3.93, still net inflationary at +1.55%/year despite buyback narrative",
+      "zh": "UNI 现价 $3.93 较国库回购成本价 $5.96 折价 33%,年化净通胀率仍达 +1.55%,回购叙事失效"
+    },
+    "stance": "bearish",
+    "confidence": "medium",
+    "keyChanges": [
+      {
+        "en": "Price declined 15.53% over 7 days to $3.926, now 33% below the $5.96 treasury burn anchor the DAO established",
+        "zh": "价格周跌 15.53% 至 $3.926,较 DAO 此前回购销毁时确立的 $5.96 锚定价格折价 33%"
+      },
+      {
+        "en": "Net emission remains +13.7M UNI/year (+1.55% inflation) as annual burns of 6.3M UNI fail to offset 20M fixed emissions",
+        "zh": "年化净增发 1370 万枚(+1.55% 通胀率),630 万枚回购销毁量无法抵消 2000 万枚固定生态释放"
+      },
+      {
+        "en": "TVL dropped 6.58% weekly to $2.65B while derivatives open interest stagnates at only $18M, showing no institutional conviction",
+        "zh": "TVL 周跌 6.58% 至 26.5 亿美元,衍生品持仓仅 1800 万美元,机构参与度极低"
+      }
+    ],
+    "contrarianObservation": {
+      "en": "Two active Temp Check proposals to expand v4 protocol fees to 5 additional chains and upgrade the fee system could double annualized revenue to $290M+, flipping net emission negative even at current price—if governance executes, the inflation problem solves itself in 2-3 quarters",
+      "zh": "治理论坛两项 Temp Check 提案拟将 v4 协议费扩展至 5 条新链并升级费用系统,若通过可使年化收入翻倍至 2.9 亿美元以上,即便当前价格下也能实现净通缩,2-3 季度内可从根本上解决通胀问题"
+    },
+    "watchNext": [
+      {
+        "en": "Vote outcomes on v4 fee expansion Temp Checks—passage could materially increase buyback budget and flip emission dynamics",
+        "zh": "v4 协议费扩展提案投票结果——通过将实质性增加回购预算并扭转增发动态"
+      },
+      {
+        "en": "Price defense of $3.50 support level—break below enters the $3.0-3.5 retail capitulation zone with no clear floor",
+        "zh": "价格能否守住 $3.50 支撑位——跌破将进入 $3.0-3.5 散户投降区间且无明确底部"
+      },
+      {
+        "en": "Weekly net emission ratio trajectory—must trend toward <1.0 (burns exceeding emissions) to restore buyback narrative credibility",
+        "zh": "周度净增发比率走势——需降至 <1.0(销毁量超过释放量)才能重建回购叙事可信度"
+      }
+    ],
+    "fullReasoning": {
+      "en": "UNI is in a confirmed downtrend, shedding 15.53% weekly to $3.926, now 33% below the $5.96 treasury burn anchor the DAO established during the 100M token burn. This signals market rejection of the DAO's own valuation. The structural issue is net inflation: at current price, annual burns of 6.3M UNI cannot offset 20M fixed emissions, resulting in +1.55%/year dilution that undermines the post-fee-switch bull case. TVL declining 6.58% compounds concerns as lower volume means fewer fees and weaker buybacks. Derivatives markets show zero conviction with only $18M open interest and neutral funding. BTC dominance above 55% indicates capital rotation away from DeFi governance tokens. Medium confidence reflects governance activity: two Temp Check proposals aim to expand v4 fees to five chains and upgrade the fee system. If executed in 2-3 quarters, revenue could double to $290M+, flipping net emission negative even at today's depressed price. But markets trade current reality—net inflation persists, price sits below the DAO's cost basis, and momentum is decisively bearish.",
+      "zh": "UNI 处于确认下跌趋势,周跌 15.53% 至 $3.926,较 DAO 在 1 亿枚代币回购销毁时确立的 $5.96 成本锚定价折价 33%,表明市场否定 DAO 自身估值。结构性问题在于净通胀:当前价格下年化销毁 630 万枚 UNI 无法抵消 2000 万枚固定生态释放,导致 +1.55% 年化稀释率,从根本上削弱费用开关后的牛市叙事。TVL 周跌 6.58% 加剧担忧,交易量下降意味着手续费收入减少、回购预算缩水。衍生品市场持仓仅 1800 万美元、资金费率中性,显示机构零信念。BTC 市占率突破 55% 表明资金正从 DeFi 治理代币转向避险资产。信心评级为中等而非极度看空,源于治理活跃度:两项 Temp Check 提案拟将 v4 协议费扩展至 5 条新链并升级费用系统,若 2-3 季度内落地,收入可翻倍至 2.9 亿美元以上,即便当前价格也能实现净通缩。但市场交易当下现实——净通胀持续、价格低于 DAO 成本价、动能明确看跌。"
+    }
+  },
+  "savedAt": "2026-12-09T23:26:22.803Z"
+}
