@@ -1,0 +1,101 @@
+{
+  "snapshot": {
+    "timestamp": "2026-12-16T03:42:32.486Z",
+    "dateISO": "2026-12-16",
+    "market": {
+      "priceUsd": 3.865,
+      "priceChange24hPct": 2.4383779485820325,
+      "priceChange7dPct": -2.8406234288587227,
+      "volume24hUsd": 5274424.66870564,
+      "marketCapUsd": 2343573434,
+      "fdvUsd": 3419920232,
+      "ath": 44.92,
+      "athChangePct": -91.38997
+    },
+    "protocol": {
+      "tvlUsd": 2447691095,
+      "tvlChange7dPct": -6.824210867923726,
+      "fees24hUsd": 1401093,
+      "fees7dUsd": 8033259.890000001,
+      "revenue24hUsd": 168223,
+      "revenue7dUsd": 978635,
+      "unichainTvlUsd": 16783294.427162588
+    },
+    "onChain": {
+      "totalSupply": 1000000000,
+      "circulatingSupply": 884128418.7861971,
+      "burnedTotal": 115871581.21380293,
+      "treasuryBalance": 262247996.305835,
+      "top10ConcentrationPct": null,
+      "newBurns24h": null
+    },
+    "derivatives": {
+      "openInterestUsd": 19416647.119,
+      "fundingRatePct": 0.0038250078461,
+      "longShortRatio": 1.84,
+      "liquidations24hUsd": null
+    },
+    "crossMarket": {
+      "ethPriceUsd": 1400.14,
+      "uniEthRatio": 0.0027604382418900965,
+      "btcDominance": 53.287912399825345,
+      "defiTvlUsd": 57206735972.316505
+    },
+    "governance": {
+      "activeProposals": [],
+      "recentDiscussion": [
+        "[Research & Mainnet Release] LiquidityShield Labs Releases 5-Part Quantitative Monograph Series (Papers I–V), 256-Bit Empirical Enclosures, and Non-Custodial Uniswap v4 Hook Ruleset Alignment (https://gov.uniswap.org/t/research-mainnet-release-liquidityshield-labs-releases-5-part-quantitative-monograph-series-papers-i-v-256-bit-empirical-enclosures-and-non-custodial-uniswap-v4-hook-ruleset-alignment/26380)",
+        "Everyday UNI holders and delegation: what they don't realize, from the wallet-support side (https://gov.uniswap.org/t/everyday-uni-holders-and-delegation-what-they-dont-realize-from-the-wallet-support-side/26377)",
+        "SEC's 2026 Guidance: Does Reliance on a Single Development Team Undermine Decentralization (https://gov.uniswap.org/t/secs-2026-guidance-does-reliance-on-a-single-development-team-undermine-decentralization/26351)",
+        "[Temp Check] Protocol Fee Expansion: v4 on Five More Chains (https://gov.uniswap.org/t/temp-check-protocol-fee-expansion-v4-on-five-more-chains/26349)",
+        "[Temp Check] Upgrade the v4 Protocol Fee System (https://gov.uniswap.org/t/temp-check-upgrade-the-v4-protocol-fee-system/26348)"
+      ]
+    },
+    "errors": []
+  },
+  "analysis": {
+    "headline": {
+      "en": "UNI trades 35% below treasury burn anchor as net inflation (+2.01%/yr) overrides bullish protocol narrative",
+      "zh": "UNI 较国库销毁锚定价低 35%,年化净通胀 +2.01% 压制协议利好叙事"
+    },
+    "stance": "bearish",
+    "confidence": "high",
+    "keyChanges": [
+      {
+        "en": "TVL dropped 6.82% over 7 days to $2.45B, signaling declining protocol usage amid broader DeFi weakness",
+        "zh": "TVL 七日跌 6.82% 至 $24.5 亿,显示协议使用量下降,符合 DeFi 整体疲软趋势"
+      },
+      {
+        "en": "Net annual emission remains +17.76M UNI (+2.01% inflation): $8.67M buyback budget at $3.86 burns only 2.24M vs 20M emitted",
+        "zh": "年化净增发仍为 +1776 万枚 UNI(+2.01% 通胀):$867 万回购预算在 $3.86 价位仅销毁 224 万枚,对冲不了 2000 万增发"
+      },
+      {
+        "en": "Price fell 2.84% over 7d to $3.865, now 35% below the $5.96 treasury burn anchor—market rejects DAO's own valuation",
+        "zh": "价格七日跌 2.84% 至 $3.865,较 $5.96 国库销毁锚定价低 35%——市场否定 DAO 自身估值"
+      }
+    ],
+    "contrarianObservation": {
+      "en": "Temp checks for v4 expansion to 5 chains and fee system upgrades could double protocol revenue within 6 months; if executed, net inflation flips to deflation and $5.96 becomes floor not ceiling—smart money may be accumulating before formal votes",
+      "zh": "v4 扩展至五条链及费用系统升级的温度检查提案若通过,六个月内协议收入可能翻倍;若落地,净通胀将转为通缩,$5.96 将成底部而非顶部——聪明钱或在正式投票前埋伏"
+    },
+    "watchNext": [
+      {
+        "en": "Governance progression on v4 expansion and fee upgrade temp checks—formal votes could arrive in 2-3 weeks and materially change revenue trajectory",
+        "zh": "v4 扩展及费用升级提案的治理进展——正式投票可能在 2-3 周内到来,实质改变收入轨迹"
+      },
+      {
+        "en": "Net inflation breakeven price (~$5.50): if organic buying lifts price there, buyback math flips and narrative reverses overnight",
+        "zh": "净通胀盈亏平衡价(约 $5.50):若自然买盘推升至此,回购数学翻转,叙事一夜反转"
+      },
+      {
+        "en": "ETH price recovery toward $4K range—UNI/ETH ratio at 0.00276 implies mean-reversion upside if ETH stabilizes",
+        "zh": "ETH 价格回升至 $4K 区间——UNI/ETH 比率 0.00276 意味着若 ETH 企稳则有均值回归空间"
+      }
+    ],
+    "fullReasoning": {
+      "en": "UNI sits in a value trap. At $3.86, the token trades 35% below the DAO's own $5.96 fair-value mark from the treasury burn, yet the market refuses to bid it up because net inflation remains positive at +2.01% annually. Protocol revenue of $51M sounds robust, but only 17% flows to buybacks ($8.7M), which at current prices burns just 2.2M UNI against 20M emission. This 18M token annual dilution is structural bearishness. TVL dropped 6.82% over 7 days while volume sits at a pathetic $5.27M—no institutional conviction. Derivatives show neutral funding and modest long bias (1.84 ratio), suggesting retail hope without smart money validation. The two governance temp checks (v4 expansion to 5 chains, fee system upgrade) are the only potential catalysts, but they're weeks away from on-chain votes and months from execution. Until net inflation flips negative or price reclaims $5.96, UNI remains a show-me story in a risk-off market (BTC dominance 53.29%). Bearish 1-4 weeks.",
+      "zh": "UNI 陷入价值陷阱。当前 $3.86 价格比 DAO 自己在国库销毁中标定的 $5.96 公允价值低 35%,但市场拒绝抬价,因为净通胀率仍为年化 +2.01%。协议年化收入 $51M 看似稳健,但仅 17% 用于回购($8.7M),按当前价格仅能销毁 220 万枚 UNI,对冲不了 2000 万枚年度增发。这 1800 万枚年化净增发是结构性利空。TVL 七日跌 6.82%,24 小时交易量仅 $5.27M——无机构信念。衍生品资金费率中性,多空比 1.84 显示散户偏多但无聪明钱验证。两个治理提案(v4 扩展至五条链、费用系统升级)是唯一潜在催化剂,但距离链上投票还有数周,执行需数月。在净通胀转负或价格收复 $5.96 之前,UNI 在避险市场(BTC 主导率 53.29%)中仍是'拿数据说话'的故事。1-4 周看空。"
+    }
+  },
+  "savedAt": "2026-12-16T03:43:38.076Z"
+}
