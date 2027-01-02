@@ -1,45 +1,45 @@
 {
   "snapshot": {
-    "timestamp": "2027-01-01T16:39:38.211Z",
-    "dateISO": "2027-01-01",
+    "timestamp": "2027-01-02T15:17:48.837Z",
+    "dateISO": "2027-01-02",
     "market": {
-      "priceUsd": 4.908,
-      "priceChange24hPct": 1.9314641744548278,
-      "priceChange7dPct": 10.2178306759488,
-      "volume24hUsd": 5280923.218443297,
-      "marketCapUsd": 2967910489,
-      "fdvUsd": 4332655187,
+      "priceUsd": 4.361,
+      "priceChange24hPct": -10.616929698708748,
+      "priceChange7dPct": -2.0660229059061423,
+      "volume24hUsd": 9344969.331887778,
+      "marketCapUsd": 2653496943,
+      "fdvUsd": 3873708113,
       "ath": 44.92,
-      "athChangePct": -89.08169
+      "athChangePct": -90.238
     },
     "protocol": {
-      "tvlUsd": 2699802367,
-      "tvlChange7dPct": 0.8681855881990396,
-      "fees24hUsd": 768366.49,
-      "fees7dUsd": 9534786.85,
-      "revenue24hUsd": 96304,
-      "revenue7dUsd": 871951,
-      "unichainTvlUsd": 19803960.128323257
+      "tvlUsd": 2599376519,
+      "tvlChange7dPct": -2.5542992178889943,
+      "fees24hUsd": 823909,
+      "fees7dUsd": 8748488.78,
+      "revenue24hUsd": 129902,
+      "revenue7dUsd": 869385,
+      "unichainTvlUsd": 18855192.18623364
     },
     "onChain": {
       "totalSupply": 1000000000,
-      "circulatingSupply": 883466265.4297156,
-      "burnedTotal": 116533734.57028443,
+      "circulatingSupply": 883448265.4297156,
+      "burnedTotal": 116551734.57028443,
       "treasuryBalance": 262272106.79781905,
       "top10ConcentrationPct": null,
       "newBurns24h": null
     },
     "derivatives": {
-      "openInterestUsd": 25288085.428,
-      "fundingRatePct": 0.00511223857268,
-      "longShortRatio": 2.22,
+      "openInterestUsd": 21517505.436,
+      "fundingRatePct": 0.01,
+      "longShortRatio": 2.92,
       "liquidations24hUsd": null
     },
     "crossMarket": {
-      "ethPriceUsd": 1612.45,
-      "uniEthRatio": 0.003043815312102701,
-      "btcDominance": 54.15729109851153,
-      "defiTvlUsd": 60912758770.3402
+      "ethPriceUsd": 1511.72,
+      "uniEthRatio": 0.002884793480274125,
+      "btcDominance": 54.75738531424733,
+      "defiTvlUsd": 59020606035.01799
     },
     "governance": {
       "activeProposals": [],
@@ -55,47 +55,47 @@
   },
   "analysis": {
     "headline": {
-      "en": "Fade the bounce: UNI is up 10% on dead volume while buybacks retire only 8% of the 20M annual emission and governance is empty.",
-      "zh": "反弹宜减：buyback 只覆盖约 8% 的年排放，治理没有提案，一周 10% 涨幅没有成交确认。"
+      "en": "Empty governance and +2.06% net inflation leave UNI's -10.6% flush with no bid; $4.36 sits on the floor of the $4-7 zone.",
+      "zh": "治理提案真空，净增发仍为+2.06%，UNI单日跌10.6%且缺乏承接，$4.36已贴在$4-7区间下沿。"
     },
     "stance": "bearish",
     "confidence": "medium",
     "keyChanges": [
       {
-        "en": "Spot is $4.908, up 10.22% over 7 days, on $5.28M of volume against a $2.97B market cap, about 0.18% daily turnover.",
-        "zh": "现价 $4.908，7 日 +10.22%，24 小时成交 $5.28M，市值 $2.97B，日换手约 0.18%。"
+        "en": "Price fell 10.62% to $4.361 on $9.34M of volume against a $2.65B market cap. The 7-day change is only -2.07%, so the prior six days were about +9.6%: a bounce given back, not a grind lower.",
+        "zh": "价格单日下跌10.62%至$4.361，成交额只有$9.34M，市值却有$2.65B。7日跌幅仅-2.07%，倒推前6日约上涨9.6%，属于反弹回吐，不是阴跌。"
       },
       {
-        "en": "Net issuance is 18.43M UNI a year: roughly 1.57M burned versus 20M emitted. The $7.73M buyback faces about $98.2M of gross emission value. Still +2.09% inflationary.",
-        "zh": "净增发 1843 万 UNI/年：销毁约 157 万，排放 2000 万。buyback 预算 $7.73M，排放市值约 $98.2M，仍净通胀 +2.09%/年。"
+        "en": "Buybacks still fail the inflation test. The snapshot's $7.71M annual budget (17% of $45.33M protocol revenue) burns about 1.77M UNI against 20M emitted, leaving net issuance of 18.23M UNI, +2.06% a year.",
+        "zh": "回购仍过不了通胀关：年化预算$7.71M（协议收入$45.33M的17%）大约销毁177万UNI，对照2000万枚排放，净增发1823万UNI，年化+2.06%。"
       },
       {
-        "en": "Zero active proposals. Perp open interest is $25.29M, funding is +0.01%, and the long/short account ratio is 2.22: long headcount, almost no leverage.",
-        "zh": "没有进行中的提案。永续 OI $25.29M，funding rate +0.01%，多空账户比 2.22：账户偏多，杠杆几乎没有。"
+        "en": "Governance is empty: zero active proposals. Binance perp open interest is only $21.52M, funding is +0.01%, and the long/short account ratio is 2.92.",
+        "zh": "治理空窗，活跃提案为零。币安永续未平仓仅$21.52M，funding rate为+0.01%，多空账户比2.92。"
       }
     ],
     "contrarianObservation": {
-      "en": "A long does not need a vote this month. Spot is 17.6% under the DAO's own $5.96 burn mark, inside the $4-7 band, and $25.29M of open interest cannot force a long liquidation. If $4 holds, 2.09% net dilution is a valuation haircut, not a supply shock.",
-      "zh": "这个月不做投票也能持有多头。现价比 DAO 自己的 $5.96 销毁锚低 17.6%，仍在 $4-7 区间，$25.29M 的 OI 制造不出多头清算。只要 $4 守住，2.09% 的净稀释是估值折价，不是供给冲击。"
+      "en": "The long is a level, not a story. Spot is about 27% under the DAO's own $5.96 burn mark and still above the $3-3.5 capitulation band, while 7-day fees of $8.75M did not break with the token. A -10.62% move on $9.34M inside the $4-7 zone is an air pocket. If $4 holds, the 1-4 week trade is mean reversion toward that burn anchor; +2.06% annual dilution is too slow to dominate a four-week window.",
+      "zh": "多头买的是价位，不是叙事。现价较DAO自己的$5.96销毁锚折价约27%，且还在$3-3.5投降带之上，7日手续费$8.75M也没有随币价一起坏掉。-10.62%发生在$4-7区间内、只有$9.34M成交额，是流动性空洞。若$4守住，一到四周的交易是向销毁锚的均值回归；年化+2.06%的稀释在四周窗口里慢到不足以主导方向。"
     },
     "watchNext": [
       {
-        "en": "Whether a real-yield RFC reaches an on-chain vote. Until then UNI stays a reflexive token, not a cash-flow asset.",
-        "zh": "真实收益 RFC 是否进入链上投票。在此之前 UNI 仍是反身性代币，不是现金流资产。"
+        "en": "A daily close under $4.00. That break leaves the $4-7 accumulation zone and opens the $3-3.5 capitulation band.",
+        "zh": "日线是否收在$4.00之下。失守就离开$4-7吸筹区，打开$3-3.5投降带。"
       },
       {
-        "en": "Protocol revenue versus the $45.47M annualized run-rate. The $96.3K daily print annualizes near $35M and would shrink the burn.",
-        "zh": "协议收入能否守住年化 $45.47M。24 小时 $96.3K 年化接近 $35M，burn 还会缩小。"
+        "en": "A real-yield RFC that redirects buybacks from burn to stakers. Nothing is active; without it, UNI is a multiple, not a DCF.",
+        "zh": "是否出现把回购从销毁改向质押者的real-yield RFC。目前没有活跃提案；没有它，UNI按倍数定价，而不是按现金流折现。"
       },
       {
-        "en": "Price reaction at $5.96 overhead and $4.0-4.5 below, and whether BTC dominance extends past 54.16%.",
-        "zh": "上方 $5.96 与下方 $4.0-4.5 的反应，以及 BTC 主导率是否继续站上 54.16%。"
+        "en": "Whether 7-day protocol revenue holds near $869K, and whether the 2.92 long/short account ratio unwinds. Weaker fees widen net inflation; $21.52M of open interest cannot absorb spot.",
+        "zh": "7日协议收入能否守在$869K附近，以及2.92的多空账户比会不会回落。手续费转弱会放大净增发；$21.52M的未平仓接不住现货。"
       }
     ],
     "fullReasoning": {
-      "en": "UNI at $4.908 sits 17.6% under the DAO's $5.96 burn mark, inside the $4-7 band. The 10.22% weekly gain came on $5.28M of volume versus a $2.97B cap, about 0.18% turnover. Supply is the constraint. Revenue annualizes to $45.47M, the 17% buyback is $7.73M, and that retires about 1.57M UNI against a fixed 20M emission. Net issuance is 18.43M UNI, +2.09% of the 883.5M float. Gross new supply is worth about $98.2M a year; buybacks cover $7.73M. The 116.5M already burned is a stock, and the treasury still holds 262.3M. A cash-flow multiple requires redirecting buybacks to stakers, and there are zero active proposals. Open interest of $25.29M, funding at +0.01%, and a 2.22 long/short ratio show account skew without leverage. BTC dominance at 54.16% and ETH at $1.61K are hostile beta. TVL rose 0.87% over seven days, so the bounce tracked fees rather than fresh deposits. The $96.3K daily revenue print annualizes near $35M, under the $45.47M week-based run-rate, so the published burn overstates the current run-rate. Bearish for one to four weeks. Fade rallies into $5.96. A live real-yield vote or a volume-backed reclaim of $5.96 kills the short.",
-      "zh": "UNI 现价 $4.908，低于 DAO 销毁锚 $5.96 约 17.6%，处在 $4-7 区间。一周 +10.22% 的涨幅，只对应 $5.28M 成交和 $2.97B 市值，日换手约 0.18%，是漂移。供给才是硬约束。协议收入年化 $45.47M，17% 的 buyback 为 $7.73M，大约销毁 157 万 UNI，而固定排放是 2000 万。净增发 1843 万 UNI，占 8.835 亿流通盘的 +2.09%。新增供给市值约 $98.2M，buyback 只覆盖 $7.73M。已销毁的 1.165 亿是存量，金库仍握有 2.623 亿。七日协议费用 $9.53M、协议收入 $87.2 万，主网仍在产生现金流，但 17% 的分成覆盖不了每年 2000 万枚排放。流通盘 8.835 亿之上，总供应仍是 10 亿，FDV $4.33B 比市值高出约 46%，库存没有消失。Unichain TVL $19.8M，改变不了这条供给曲线。要拿到现金流倍数，必须把 buyback 从销毁改给质押者，而进行中的提案数量是零。OI $25.29M、funding rate +0.01%、多空账户比 2.22，只是账户数偏多，没有杠杆。BTC 主导率 54.16%、ETH $1.61K，beta 不利。七日 TVL 只涨 0.87%，反弹跟着手续费走，不是新增锁仓。24 小时收入 $96.3K 年化约 $35M，低于按更肥一周算出的 $45.47M，公布的 burn 高估了当前节奏。守住 $4 且治理不否决，只能解释一笔左侧仓位，解释不了一到四周的趋势。一到四周看空，反弹靠近 $5.96 就减。真实收益进入投票，或放量收复 $5.96，空头逻辑失效。"
+      "en": "UNI at $4.361 is bearish over one to four weeks because supply math and the catalyst calendar both point down. Annualized protocol revenue is $45.33M. The snapshot sets the buyback budget at 17% of that revenue, $7.71M, enough to retire about 1.77M UNI against a fixed 20M emission. Net issuance is 18.23M UNI, +2.06% of the 883.4M circulating supply. One data conflict: 7-day protocol revenue is 9.9% of fees, not the ~17% fee-switch share, while the 24-hour print is 15.8%. Even if the full $45.33M of revenue were the buyback, burn would be ~10.4M UNI and net issuance would still be positive. I use the snapshot's $7.71M budget. The DAO marked $5.96 on the treasury burn; spot is about 27% below that anchor, and no live proposal turns UNI from a reflexive governance claim into staker cash flow. Top forum threads are v4 hooks, academic interviews, and an SEC decentralization note. Zero proposals are active. Today's -10.62% printed on $9.34M of volume versus a $2.65B market cap. The 7-day change is only -2.07%, so the prior six days were roughly +9.6%: an illiquid reversal of a bounce, not a defended bid. Open interest is $21.52M, funding is +0.01%, and the long/short account ratio is 2.92, a small book tilted long. Confidence is medium, not high: 7-day fees of $8.75M are intact and price has not lost the $4-7 zone. Absent a real-yield vote, the next magnet is $3-3.5, not $5.96.",
+      "zh": "UNI现价$4.361，未来一到四周看空。问题不在DEX是否还能收手续费，而在代币供给账和催化剂日历。年化协议收入$45.33M；快照把回购预算写成该收入的17%，即$7.71M，按现价大约只能销毁177万UNI。每年固定排放2000万枚，净增发1823万枚，占流通盘883.4M的+2.06%。数据有一处冲突，必须写明：7日协议收入只相当于手续费的9.9%，并非框架里约17%的fee switch分成，24小时口径是15.8%。即便把全部$45.33M收入直接当作回购，也只够烧掉约1040万UNI，净增发仍然为正。因此我沿用快照的$7.71M预算，不把销毁叙事说满。DAO在金库销毁时把公允价值标在$5.96，现价较该锚折价约27%，但场内没有提案把回购从销毁改给质押者，UNI仍是治理期权，不是现金流资产。论坛前列是v4 hook、学术访谈和SEC去中心化讨论，活跃提案为零。今日下跌10.62%，成交额仅$9.34M，市值$2.65B；7日只跌2.07%，倒推前6日大约上涨9.6%，这是反弹之后的无量回吐，不是有承接的换手。币安永续未平仓$21.52M，funding rate为+0.01%，多空账户比2.92，衍生品盘子小且账户偏多。Timelock金库仍持有2.62亿枚UNI。信心给medium而不是high，因为7日手续费还有$8.75M，价格也尚未跌出$4-7。在real-yield进入投票之前，四周内的磁铁是$3-3.5，不是$5.96。"
     }
   },
-  "savedAt": "2027-01-01T16:41:32.101Z"
+  "savedAt": "2027-01-02T15:19:38.498Z"
 }
